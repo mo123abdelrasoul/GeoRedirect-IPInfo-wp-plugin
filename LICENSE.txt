@@ -1,0 +1,99 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+Copyright (C) 2024 Mohamed AbdElrasoul
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+                        Preamble
+
+The licenses for most software are designed to take away your
+freedom to share and change it. By contrast, the GNU General
+Public License is intended to guarantee your freedom to share and
+change free software—to make sure the software is free for all its
+users.
+
+This General Public License applies to most of the Free Software
+Foundation’s software and to any other program whose authors
+commit to using it. (Some other Free Software Foundation software is
+covered by the GNU Library General Public License instead.) You can
+apply it to your programs, too.
+
+                        TERMS AND CONDITIONS
+
+  0. Definitions.
+
+  This License refers to version 2 of the GNU General Public License.
+  The "Program" refers to any copyrightable work licensed under this
+  License. Each licensee is addressed as "you". "Licensees" and
+  "recipients" may be individuals or organizations.
+
+  1. You may copy and distribute verbatim copies of the Program’s
+  source code as you receive it, in any medium, provided that you
+  conspicuously and appropriately publish on each copy an appropriate
+  copyright notice and disclaimer of warranty; keep intact all the
+  notices that refer to this License and to the absence of any
+  warranty; and give any other recipients of the Program a copy of
+  this License along with the Program.
+
+  2. You may modify your copy or copies of the Program or any portion
+  of it, thus forming a work based on the Program, and copy and
+  distribute such modifications or work under the terms of Section 1
+  above, provided that you also meet all of these conditions:
+
+  a) You must cause the modified files to carry prominent notices
+  stating that you changed the files and the date of any change.
+
+  b) You must cause any work that you distribute or publish, that in
+  whole or in part contains or is derived from the Program or any part
+  thereof, to be licensed as a whole at no charge to all third parties
+  under the terms of this License.
+
+  c) If the modified program normally reads commands interactively
+  when run, you must cause it, when started running for such
+  interactive use in the most ordinary way, to print or display an
+  announcement including an appropriate copyright notice and a notice
+  that there is no warranty (or else, say that you provide a warranty),
+  and that users may redistribute the program under these conditions.
+
+  3. You may not impose any further restrictions on the rights
+  granted by this License. For example, you may not impose a license
+  fee, or charge for the program, except in the case of providing
+  the program under a subscription service. You may not restrict the
+  access of others to the source code.
+
+  4. If you use the Program to make modifications or adaptations, or
+  you write a derivative work based on the Program, you must license
+  your derivative work under the terms of this License.
+
+  5. The GNU General Public License does not permit incorporating your
+  program into proprietary programs. If you wish to use the Program in
+  conjunction with proprietary programs, you must keep the Program and
+  your proprietary code separate and ensure that you comply with all
+  the requirements of this License.
+
+  6. This License will terminate automatically if you fail to comply
+  with any of its terms. However, if you cure such failure within 30
+  days after you become aware of it, the License will not terminate.
+
+  7. This License shall be governed by and construed in accordance with
+  the laws of the United States of America.
+
+  8. In the event that any provision of this License is held to be
+  invalid or unenforceable, the remaining provisions will remain in
+  full force and effect.
+
+  9. If you have questions about this License, please contact the Free
+  Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,
+  MA 02110-1301, USA.
+
+This is free software. You are welcome to redistribute it under
+certain conditions; see the GNU General Public License for details.
+
+                        Additional Information
+
+This plugin uses the Ipinfo service for IP address information.
+The use of the Ipinfo service is subject to its own terms and conditions. 
+Please refer to Ipinfo's [terms of service](https://ipinfo.io/terms) and [privacy policy](https://ipinfo.io/privacy) for more details.
+
+Geo Redirect IPInfo

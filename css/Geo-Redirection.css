@@ -1,0 +1,53 @@
+/* تحديد عرض العناصر */
+input[type="text"], 
+button {
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+/* تنسيق الأزرار */
+button.button.button-secondary, 
+button.remove-rule-button {
+    background-color: #0073aa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.button.button-secondary:hover, 
+button.remove-rule-button:hover {
+    background-color: #005a8c;
+}
+
+button.button.button-primary {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.button.button-primary:hover {
+    background-color: #218838;
+}
+
+/* تنسيق الجداول */
+.form-table th {
+    text-align: left;
+    padding: 10px 0;
+}
+
+.form-table td {
+    padding: 10px 0;
+}
+
+/* تحسين الواجهات */
+.wrap h2 {
+    margin-top: 30px;
+}
